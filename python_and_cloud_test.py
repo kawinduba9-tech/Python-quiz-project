@@ -45,14 +45,24 @@ if answer3.strip() == "7":
 else:
     print("Incorrect! The correct answer is 7.")
 
+answer4 = input("4. What is the capital of Japan? ")
+
+if answer4.strip().lower() == "tokyo":
+    print("Correct!")
+    score += 1
+else:
+    print("Incorrect! The correct answer is Tokyo.")
+
 print("\nQuiz Completed!")
 print("Player Name:", user_name)
-print("Final Score:", score, "/ 3")
+print("Final Score:", score, "/ 4")
 
-if score == 3:
+if score == 4:
     print("Excellent! Well done!")
+elif score == 3:
+    print("Great!")
 elif score == 2:
-    print("Good job!")
+    print("Good Job!")
 elif score == 1:
     print("Keep practising!")
 else:
